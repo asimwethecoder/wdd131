@@ -1,0 +1,198 @@
+:root {
+    --navy: #1b263b;
+    --blue: #1d4e89;
+    --amber: #b45309;
+    --light: #f4f6f8;
+    --text: #222222;
+    --border: #6b7280;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: "Roboto", Arial, sans-serif;
+    line-height: 1.5;
+    color: var(--text);
+    background-color: var(--light);
+}
+
+header,
+footer {
+    text-align: center;
+    padding: 1.25rem 1rem;
+    color: #ffffff;
+    background-color: var(--navy);
+}
+
+main {
+    flex: 1;
+    width: 100%;
+    max-width: 34rem;
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+}
+
+form,
+.confirmation {
+    padding: 1.5rem;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #00000018;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.field > label,
+legend {
+    font-weight: 700;
+    color: var(--navy);
+}
+
+.required-mark {
+    color: #b00020;
+}
+
+select,
+input[type="date"],
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 0.65rem;
+    font: inherit;
+    color: var(--text);
+    background-color: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+fieldset {
+    padding: 0.5rem 1rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+}
+
+legend {
+    padding: 0 0.35rem;
+}
+
+.stars {
+    display: flex;
+}
+
+/* Radios stay focusable for keyboard users but are visually replaced by stars */
+.stars input,
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.stars label {
+    padding: 0 0.2rem;
+    font-size: 2.25rem;
+    color: var(--amber);
+    cursor: pointer;
+}
+
+/* Grey when nothing is chosen, and for stars after the chosen one */
+.stars input:invalid ~ label,
+.stars input:checked + label ~ label {
+    color: #7a808a;
+}
+
+.stars label:hover {
+    text-shadow: 0 0 6px var(--amber);
+}
+
+.stars input:focus-visible + label {
+    outline: 3px solid var(--blue);
+}
+
+.check {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.35rem 0;
+    cursor: pointer;
+}
+
+.check input {
+    width: 1.1rem;
+    height: 1.1rem;
+}
+
+input[type="submit"] {
+    padding: 0.85rem;
+    font: inherit;
+    font-weight: 700;
+    color: #ffffff;
+    background-color: var(--blue);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: var(--navy);
+}
+
+.confirmation {
+    text-align: center;
+}
+
+.confirmation h2 {
+    color: var(--navy);
+    margin-bottom: 0.75rem;
+}
+
+.confirmation p {
+    margin: 0.75rem 0;
+}
+
+a {
+    color: var(--blue);
+}
+
+footer {
+    font-size: 0.9rem;
+}
+
+@media (min-width: 40rem) {
+    main {
+        padding-top: 2.5rem;
+    }
+
+    form,
+    .confirmation {
+        padding: 2rem;
+    }
+
+    input[type="submit"] {
+        align-self: flex-start;
+        padding-inline: 2rem;
+    }
+}
