@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jozi Work Brew Site Plan – WDD 131 – Derrick Asimwe</title>
+    <meta name="description" content="Site plan for Jozi Work Brew, a directory of remote-friendly coffee shops and workspaces in Johannesburg.">
+    <meta name="author" content="Derrick Asimwe">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/siteplan.css">
+</head>
+<body>
+    <header>
+        <img src="images/logo.svg" alt="Jozi Work Brew logo: a steaming coffee cup" width="80" height="80">
+        <h1>Jozi Work Brew: Site Plan</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Site Name</h2>
+            <p><strong>Jozi Work Brew</strong></p>
+            <p>"Jozi" is a popular nickname for Johannesburg, "Work" points to remote work, coding and studying, and "Brew" refers to coffee. The name is short and says where the site is and what it helps visitors find.</p>
+            <p>Optional domain idea (availability not checked): joziworkbrew.co.za</p>
+        </section>
+
+        <section>
+            <h2>Site Purpose</h2>
+            <p>Jozi Work Brew is an informational directory of coffee shops and work-friendly spaces around Johannesburg that suit remote work, freelance coding and studying. It provides:</p>
+            <ul>
+                <li>A home page that introduces the directory and highlights featured spots.</li>
+                <li>A directory page with neighborhood filtering and details on seating, power outlets, Wi-Fi reliability and noise or ambiance.</li>
+                <li>A suggestion page with a form where visitors add more spots. Suggestions are saved in the visitor's browser with localStorage.</li>
+            </ul>
+            <p><strong>Target audience:</strong> remote workers, freelancers and students looking for a dependable, productive place to work in Johannesburg.</p>
+        </section>
+
+        <section>
+            <h2>Scenarios</h2>
+            <ul>
+                <li>Which coffee shops in my neighborhood have reliable Wi-Fi?</li>
+                <li>Where can I find a seat near a power outlet for a long coding session?</li>
+                <li>Which spaces are quiet enough for studying or an online meeting?</li>
+                <li>How can I suggest a work-friendly spot that is not listed?</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Color Schema</h2>
+            <table>
+                <caption>Site colors and where each one is used</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Color</th>
+                        <th scope="col">Hex code</th>
+                        <th scope="col">Where it is used</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row"><span class="swatch espresso"></span>Espresso</th>
+                        <td>#3b2418</td>
+                        <td>Header and footer backgrounds, headings, table headings</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="swatch teal"></span>Deep teal</th>
+                        <td>#1d5c63</td>
+                        <td>Links, buttons, heading underlines and other accents</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="swatch caramel"></span>Caramel</th>
+                        <td>#e0a458</td>
+                        <td>Logo, header border and highlights on espresso backgrounds</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="swatch cream"></span>Cream</th>
+                        <td>#faf5ec</td>
+                        <td>Page background, text on espresso backgrounds</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="swatch charcoal"></span>Charcoal</th>
+                        <td>#222222</td>
+                        <td>Paragraph and list text</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Typography</h2>
+            <h3>Heading font: Montserrat (bold)</h3>
+            <p>Used for the site title, page headings, section headings and navigation.</p>
+            <p class="sample heading-font">Find your next work spot in Johannesburg</p>
+            <h3>Body font: Open Sans (regular and bold)</h3>
+            <p>Used for paragraphs, lists, tables, form labels and the footer.</p>
+            <p class="sample">Compare seating, power outlets, Wi-Fi reliability and noise levels before you pack your laptop. 0123456789</p>
+        </section>
+
+        <section>
+            <h2>Wireframes</h2>
+            <p>Home page layout. On small screens the content stacks in one column. On wider screens the navigation sits in a row and the workspace cards form three columns.</p>
+            <div class="wireframes">
+                <figure>
+                    <img src="images/wireframe-mobile.svg" alt="Mobile home page wireframe in one column: header with logo and menu button, hero image, introduction, neighborhood filter, three stacked workspace cards, suggest a spot link and footer" width="320" height="736">
+                    <figcaption>Mobile view</figcaption>
+                </figure>
+                <figure class="desktop">
+                    <img src="images/wireframe-desktop.svg" alt="Desktop home page wireframe: header with logo and horizontal navigation, wide hero image, introduction, neighborhood filter, three workspace cards side by side, suggest a spot banner and footer" width="800" height="652">
+                    <figcaption>Desktop (wide) view</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>WDD 131 – Derrick Asimwe</p>
+    </footer>
+</body>
+</html>

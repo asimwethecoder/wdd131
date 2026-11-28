@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 652" width="800" height="652" font-family="Arial, sans-serif" font-size="20" text-anchor="middle">
+  <g fill="#ffffff" stroke="#222222" stroke-width="2">
+    <rect x="1" y="1" width="798" height="650"/>
+    <rect x="16" y="16" width="250" height="60" fill="#dddddd"/>
+    <rect x="278" y="16" width="506" height="60" fill="#dddddd"/>
+    <rect x="16" y="90" width="768" height="200"/>
+    <rect x="16" y="304" width="768" height="60"/>
+    <rect x="16" y="430" width="246" height="110"/>
+    <rect x="277" y="430" width="246" height="110"/>
+    <rect x="538" y="430" width="246" height="110"/>
+    <rect x="16" y="554" width="768" height="36"/>
+    <rect x="16" y="600" width="768" height="38" fill="#dddddd"/>
+    <rect x="16" y="378" width="768" height="40"/>
+  </g>
+  <g fill="#222222">
+    <text x="141" y="53">Logo + site name</text>
+    <text x="531" y="53">Home | Directory | Suggest a Spot</text>
+    <text x="400" y="197">Hero image</text>
+    <text x="400" y="341">Heading + introduction</text>
+    <text x="139" y="492">Workspace card 1</text>
+    <text x="400" y="492">Workspace card 2</text>
+    <text x="661" y="492">Workspace card 3</text>
+    <text x="400" y="579">Suggest a spot banner</text>
+    <text x="400" y="626">Footer</text>
+    <text x="400" y="404">Neighborhood filter</text>
+  </g>
+</svg>
