@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jozi Work Brew – Remote-Friendly Coffee & Workspaces in Johannesburg</title>
+    <meta name="description" content="Find coffee shops and workspaces in Johannesburg suited to remote work, coding and studying.">
+    <meta name="author" content="Derrick Asimwe">
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <header>
+        <a class="brand" href="index.html">
+            <img src="images/logo.svg" alt="Jozi Work Brew logo: a steaming coffee cup" width="60" height="60">
+            <span>Jozi Work Brew</span>
+        </a>
+        <button id="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">&#9776; Menu</button>
+        <nav id="site-nav" aria-label="Main">
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="directory.html">Directory</a>
+            <a href="suggest.html">Suggest a Spot</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <img src="images/hero.svg" alt="Johannesburg skyline at dusk above a steaming coffee cup" width="1200" height="400">
+            <div>
+                <h1>Find your next work spot in Johannesburg</h1>
+                <p>Coffee shops and work-friendly spaces for remote work, freelance coding and studying, compared by seating, power outlets, Wi-Fi reliability and noise.</p>
+                <a class="button" href="directory.html">Browse the directory</a>
+            </div>
+        </section>
+
+        <section>
+            <h2>Pick your neighborhood</h2>
+            <p>Choose an area to see matching featured spots.</p>
+            <label for="area">Neighborhood</label>
+            <select id="area"></select>
+            <p id="result-count" role="status"></p>
+            <div id="cards" class="cards"></div>
+        </section>
+
+        <section class="banner">
+            <h2>Know a great spot?</h2>
+            <p>Tell us about a coffee shop or workspace that is not listed yet.</p>
+            <a class="button" href="suggest.html">Suggest a spot</a>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; <span id="currentyear"></span> Jozi Work Brew &ndash; WDD 131 &ndash; Derrick Asimwe</p>
+        <p id="lastModified"></p>
+    </footer>
+    <script src="scripts/getdates.js"></script>
+    <script src="scripts/menu.js"></script>
+    <script src="scripts/spots.js"></script>
+    <script src="scripts/directory.js"></script>
+</body>
+</html>

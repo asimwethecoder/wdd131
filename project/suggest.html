@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suggest a Spot – Jozi Work Brew</title>
+    <meta name="description" content="Suggest a work-friendly coffee shop or workspace in Johannesburg. Saved in your browser.">
+    <meta name="author" content="Derrick Asimwe">
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <header>
+        <a class="brand" href="index.html">
+            <img src="images/logo.svg" alt="Jozi Work Brew logo: a steaming coffee cup" width="60" height="60">
+            <span>Jozi Work Brew</span>
+        </a>
+        <button id="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">&#9776; Menu</button>
+        <nav id="site-nav" aria-label="Main">
+            <a href="index.html">Home</a>
+            <a href="directory.html">Directory</a>
+            <a href="suggest.html" aria-current="page">Suggest a Spot</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Suggest a Spot</h1>
+        <p>Add a coffee shop or workspace. Suggestions are saved in this browser only, using localStorage, and show up in the directory.</p>
+        <form id="suggest-form" class="suggest">
+            <label for="name">Name of the spot</label>
+            <input type="text" id="name" name="name" required minlength="2" maxlength="60">
+
+            <label for="area">Neighborhood</label>
+            <input type="text" id="area" name="area" required maxlength="40" placeholder="e.g. Rosebank">
+
+            <label for="wifi">Wi-Fi reliability</label>
+            <select id="wifi" name="wifi" required>
+                <option value="">Choose one</option>
+                <option>Excellent</option>
+                <option>Good</option>
+                <option>Fair</option>
+            </select>
+
+            <label for="noise">Noise level</label>
+            <select id="noise" name="noise" required>
+                <option value="">Choose one</option>
+                <option>Quiet</option>
+                <option>Moderate</option>
+                <option>Lively</option>
+            </select>
+
+            <fieldset>
+                <legend>Power outlets</legend>
+                <label><input type="radio" name="power" value="Plenty" required> Plenty</label>
+                <label><input type="radio" name="power" value="Some"> Some</label>
+                <label><input type="radio" name="power" value="Few"> Few</label>
+            </fieldset>
+
+            <label for="seating">Seating</label>
+            <input type="text" id="seating" name="seating" required maxlength="80" placeholder="e.g. Long communal tables and booths">
+
+            <label for="notes">Notes (optional)</label>
+            <textarea id="notes" name="notes" rows="3" maxlength="200"></textarea>
+
+            <button type="submit">Save suggestion</button>
+        </form>
+        <p id="message" role="status"></p>
+
+        <h2>Your saved suggestions (<span id="saved-count">0</span>)</h2>
+        <ul id="saved-list"></ul>
+        <button type="button" id="clear-saved">Clear my suggestions</button>
+    </main>
+    <footer>
+        <p>&copy; <span id="currentyear"></span> Jozi Work Brew &ndash; WDD 131 &ndash; Derrick Asimwe</p>
+        <p id="lastModified"></p>
+    </footer>
+    <script src="scripts/getdates.js"></script>
+    <script src="scripts/menu.js"></script>
+    <script src="scripts/suggest.js"></script>
+</body>
+</html>

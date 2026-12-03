@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Directory – Jozi Work Brew</title>
+    <meta name="description" content="Filter Johannesburg work-friendly coffee shops by neighborhood, Wi-Fi, power outlets and noise.">
+    <meta name="author" content="Derrick Asimwe">
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <header>
+        <a class="brand" href="index.html">
+            <img src="images/logo.svg" alt="Jozi Work Brew logo: a steaming coffee cup" width="60" height="60">
+            <span>Jozi Work Brew</span>
+        </a>
+        <button id="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">&#9776; Menu</button>
+        <nav id="site-nav" aria-label="Main">
+            <a href="index.html">Home</a>
+            <a href="directory.html" aria-current="page">Directory</a>
+            <a href="suggest.html">Suggest a Spot</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Directory</h1>
+        <p>Filter by neighborhood and by the things that matter for a long work session. Spots you suggest on this device appear here too.</p>
+        <form id="filters" class="filters">
+            <div>
+                <label for="area">Neighborhood</label>
+                <select id="area"></select>
+            </div>
+            <div>
+                <label for="wifi">Wi-Fi reliability</label>
+                <select id="wifi">
+                    <option value="all">Any</option>
+                    <option value="Excellent">Excellent</option>
+                    <option value="Good">Good or better</option>
+                </select>
+            </div>
+            <div>
+                <label for="noise">Noise level</label>
+                <select id="noise">
+                    <option value="all">Any</option>
+                    <option value="Quiet">Quiet</option>
+                    <option value="Moderate">Moderate</option>
+                    <option value="Lively">Lively</option>
+                </select>
+            </div>
+            <label class="check"><input type="checkbox" id="power"> Plenty of power outlets</label>
+        </form>
+        <p id="result-count" role="status"></p>
+        <div id="cards" class="cards"></div>
+        <p class="note">Details are sample data and should be confirmed with each venue.</p>
+    </main>
+    <footer>
+        <p>&copy; <span id="currentyear"></span> Jozi Work Brew &ndash; WDD 131 &ndash; Derrick Asimwe</p>
+        <p id="lastModified"></p>
+    </footer>
+    <script src="scripts/getdates.js"></script>
+    <script src="scripts/menu.js"></script>
+    <script src="scripts/spots.js"></script>
+    <script src="scripts/directory.js"></script>
+</body>
+</html>
